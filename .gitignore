@@ -8,5 +8,8 @@ __pycache__/
 .ruff_cache/
 artifacts/
 all_legacy/
-data/
-reports/
+data/*
+!data/vlqa_drill/
+reports/*
+!reports/phan_tich_vlegal_bench_2512.14554v1.md
+!reports/phan_tich_neco_alqac2023_2309.05500.md
